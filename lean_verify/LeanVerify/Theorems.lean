@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms phoenix_resurrection_ci_reentrancy_blocked
+#print axioms phoenix_resurrection_ci_underpaid_rejected
+#print axioms phoenix_resurrection_ci_zero_owner_rejected
+#print axioms phoenix_resurrection_ci_mint_preserves_cap
+#print axioms phoenix_resurrection_ci_mint_conserves_supply_diff
+end LeanVerify
